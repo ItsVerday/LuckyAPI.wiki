@@ -14,7 +14,8 @@ func load(modloader: Reference, mod_info, tree: SceneTree):
     # Load a mod symbol from the file symbols/YourModSymbol.gd, and add it to the game.
     modloader.add_mod_symbol("res://<mod-id>/symbols/YourModSymbol.gd")
     # ...
-
+```
+```gdscript
 ### mods/<mod-id>/symbols/YourModSymbol.gd
 extends "res://modloader/ModSymbol.gd"
 
