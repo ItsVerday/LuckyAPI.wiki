@@ -1,0 +1,1 @@
+## [Installation](https://github.com/ValgoBoi/LuckyAPI/wiki/Installation)
