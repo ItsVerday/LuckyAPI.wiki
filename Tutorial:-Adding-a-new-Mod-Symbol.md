@@ -64,15 +64,16 @@ func init(modloader: Reference, params):
 func add_conditional_effects(symbol, adjacent):
     # Loop over every adjacent symbol, and add an effect for that symbol.
     for i in adjacent:
-        # Add an effect to this symbol. This uses LuckyAPI's effect builder api, which automatically handles all the
-        # hassle of dealing with internal weirdness. Essentially, if the symbol we are looking at is a rainbow, then
-        # change its value multiplier by the value stored in values index 0 (which is 2), and animate it along with the
-        # original symbol with a bouncing animation, as well as playing the "default" sound effect.
+        # Add an effect to this symbol. This uses LuckyAPI's effect builder API, which automatically handles
+        # all the hassle of dealing with internal weirdness. Essentially, if the symbol we are looking at is
+        # a rainbow, then change its value multiplier by the value stored in values index 0 (which is 2), and
+        # animate it along with the original symbol with a bouncing animation, as well as playing the "default"
+        # sound effect.
         symbol.add_effect_for_symbol(i, effect().if_type("rainbow").change_value_multiplier(values[0]).animate("bounce", "default", [symbol, i]))
     
-    # Another effect, this time applied to the symbol itself. Essentially, if a randomly generated value (0 to 100) is
-    # less than index 1 of our values array (which is 10), then transform the symbol into a thunder cloud symbol, and animate
-    # this symbol with a "shake" animation, with the "transform" sound effect. In other words, there is a 10% chance that
-    # the symbol will change into a thunder cloud and shake.
+    # Another effect, this time applied to the symbol itself. Essentially, if a randomly generated value (0 to 100)
+    # is less than index 1 of our values array (which is 10), then transform the symbol into a thunder cloud symbol,
+    # and animate this symbol with a "shake" animation, with the "transform" sound effect. In other words, there is
+    # a 10% chance that the symbol will change into a thunder cloud and shake.
     symbol.add_effect(effect().if_value_random(1).change_type("thunder_cloud").animate("shake", "transform"))
 ```
