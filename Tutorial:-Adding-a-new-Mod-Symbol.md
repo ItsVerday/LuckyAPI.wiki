@@ -1,6 +1,3 @@
-## Want to know how to get started modding? Go [here]()!
-## Looking for a reference on how to make a Mod Symbol? Go [here]() instead.
-
 Mod symbols are one of the integral parts to many LuckyAPI mods. In order to create your mod symbol, you will need to create a new GDscript file in your mod folder. I think it'll be easiest to give a full example of a mod symbol's code from my own mod, and then break the example down.
 
 ```gdscript
@@ -24,36 +21,42 @@ func init(modloader: Reference, params):
     # Set this symbol's reference to the modloader. Always include this line.
     self.modloader = modloader
     
-    # The symbol's internal identifier. This should be unique to your symbol. You may even want to prefix it with your mod id.
+    # The symbol's internal identifier. This should be unique to your symbol. You may even want to prefix
+    # it with your mod id.
     self.id = "cloud"
-    # The symbol's base value, without any multipliers/bonuses/etc. Generally this shouldn't be above 5, even for very rare symbols.
+    # The symbol's base value, without any multipliers/bonuses/etc. Generally this shouldn't be above 5,
+    # even for very rare symbols.
     self.value = 2
-    # The symbol's values array, which is used to determine things such as percent chances of your symbol doing something,
-    # or how much you multiply another symbol's value by. This will be explained in greater detail later.
+    # The symbol's values array, which is used to determine things such as percent chances of your symbol
+    # doing something, or how much you multiply another symbol's value by. This will be explained in
+    # greater detail later.
     self.values = [2, 10]
     # The symbol's rarity. Valid values are "common", "uncommon", "rare", or "very_rare".
     self.rarity = "uncommon"
-    # The symbol's groups. Groups are used by other symbols and items to apply effects to all symbols in a group. For example,
-    # Mrs. Fruit eats symbols in the group "fruitlikes", and no other symbols. This symbol isn't in any groups, but a symbol can be in as few or as many groups as you like.
+    # The symbol's groups. Groups are used by other symbols and items to apply effects to all symbols in
+    # a group. For example, Mrs. Fruit eats symbols in the group "fruitlikes", and no other symbols. This
+    # symbol isn't in any groups, but a symbol can be in as few or as many groups as you like.
     self.groups = []
-    # This essentially adds sound effects to a symbol from another pre-existing symbol. Whenever this symbol does something,
-    # the sound effect from the symbol id specified here will be played.
+    # This essentially adds sound effects to a symbol from another pre-existing symbol. Whenever this symbol
+    # does something, the sound effect from the symbol id specified here will be played.
     add_sfx_redirect("mrs_fruit")
-    # Internally, symbols can have multiple sound effects with different names. By default, a symbol uses the sound effect
-    # named "default". The 2nd argument is the old symbol's sound effect name.  The 3rd parameter is this symbol's effect name.
-    # Essentially, we are making it so that the rain symbol's "default" sound effect is used for this symbol's "transform" sound effect.
+    # Internally, symbols can have multiple sound effects with different names. By default, a symbol uses the
+    # sound effect named "default". The 2nd argument is the old symbol's sound effect name. The 3rd parameter
+    # is this symbol's effect name. Essentially, we are making it so that the rain symbol's "default" sound
+    # effect is used for this symbol's "transform" sound effect.
     add_sfx_redirect("rain", "default", "transform")
     
-    # This sets the symbol's texture to a loaded texture. The path can be anything you like, including a path to a vanilla
-    # symbol texture, but I recommend using a custom texture for your symbol. This path loads an image with the name
-    # "your_mod_symbol.png" from the symbols folder (that this script is also in) as the symbol texture.
+    # This sets the symbol's texture to a loaded texture. The path can be anything you like, including a path
+    # to a vanilla symbol texture, but I recommend using a custom texture for your symbol. This path loads an
+    # image with the name "your_mod_symbol.png" from the symbols folder (that this script is also in) as the
+    # symbol texture.
     self.texture = load_texture("res://<mod-id>/symbols/your_mod_symbol.png")
-    # The symbol's display name. This is shown to the player when on the symbol selection screen, as well as when your symbol
-    # is being hovered over in a menu.
+    # The symbol's display name. This is shown to the player when on the symbol selection screen, as well as
+    # when your symbol is being hovered over in a menu.
     self.name = "Cloud"
-    # This symbol's description, including formatting tags and all. The <icon_???> represents another symbol or item in the
-    # description that can be hovered over. The <color_???> changes the text's color, which is reverted by a <end>. The <value_?>
-    # represents a value from the value array, defined above.
+    # This symbol's description, including formatting tags and all. The <icon_???> represents another symbol or
+    # item in the description that can be hovered over. The <color_???> changes the text's color, which is
+    # reverted by a <end>. The <value_?> represents a value from the value array, defined above.
     self.description = "Adjacent <icon_rainbow> give <color_E14A68><value_1>x<end> more <icon_coin>. Has a <color_E14A68><value_2>%<end> chance of transforming into <icon_thunder_cloud>."
 
 # This is called whenever your symbol needs to add effects. An effect is basically an action the symbol can
