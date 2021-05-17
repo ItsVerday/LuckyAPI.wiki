@@ -77,3 +77,28 @@ func add_conditional_effects(symbol, adjacent):
     # a 10% chance that the symbol will change into a thunder cloud and shake.
     symbol.add_effect(effect().if_value_random(1).change_type("thunder_cloud").animate("shake", "transform"))
 ```
+
+To begin with, create a new file in your mod called `symbols/<SymbolID>.gd`. In your `mod.gd` file, make sure to register your symbol: `modloader.add_mod_symbol("res://<mod-id>/symbols/<SymbolID>.gd")`. This will add your symbol to the game, and integrate it with all of the game's internal gameplay systems. Now, it's time to actually make your symbol do something. In your `<SymbolID>.gd` file, you'll want to paste this boilerplate code:
+```gdscript
+extends "res://modloader/ModSymbol.gd"
+
+# Called when the symbol is first initialized.
+func init(modloader: Reference, params):
+    # Set this symbol's reference to the modloader. Always include this line.
+    self.modloader = modloader
+    
+    self.id = ""
+    self.value = 1
+    self.values = []
+    self.rarity = "common"
+    self.groups = []
+    
+    self.texture = load_texture("res://<mod-id>/symbols/<symbol_id>.png")
+    self.name = "Display Name"
+    self.description = "This symbol does something really cool, though we're not sure what that is."
+```
+
+First, you'll want to decide on the internal ID for your symbol, and set the symbol ID to that ID. For example, `self.id = "symbol_id"`. Make your ID all lowercase, with underscores for spaces. Next, you'll want to decide how many coins your symbol will give by default, without any buffs or effects. Generally, common symbols give 1 coin, uncommons give 2, rares give 3, and very rares give 4-5. There are some symbols that don't follow this pattern, so this is just a rule of thumb. For example, an uncommon symbol might use `self.value = 2`. We can ignore the values array for now. You will also want to choose a rarity for your symbol: `"common", "uncommon", "rare", or "very_rare"`. This should correlate with your symbol value from earlier. You can also add your symbol to any groups in the `self.groups` array.
+
+The next 3 properties are display-based, as they aren't used for gameplay. First is the symbol's texture. You can simply replace the `<mod-id>` with your mod's ID, and the `<symbol_id>` with your symbol's ID. If you are using another path for your symbol texture, use that instead. The name is pretty self-explanatory, it's just the display name for your symbol in the Symbol Selection menu, as well as in tooltips. Finally, the description is the symbol's description. You can leave it blank if your symbol doesn't have any special effects.
+
