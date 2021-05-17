@@ -130,4 +130,5 @@ func update_value_text(symbol, values):
     symbol.value_text_color = "<color_E14A68>"
 ```
 
+Remember, if you ever need help with making mods, feel free to join [our Discord Server](https://discord.gg/7ZncdvbXp7) and ask for help!
 This should be enough information for you to add any modded symbols you want to add. Now go ahead and make something cool!
