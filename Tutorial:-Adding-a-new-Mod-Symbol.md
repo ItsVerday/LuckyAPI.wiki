@@ -102,3 +102,32 @@ First, you'll want to decide on the internal ID for your symbol, and set the sym
 
 The next 3 properties are display-based, as they aren't used for gameplay. First is the symbol's texture. You can simply replace the `<mod-id>` with your mod's ID, and the `<symbol_id>` with your symbol's ID. If you are using another path for your symbol texture, use that instead. The name is pretty self-explanatory, it's just the display name for your symbol in the Symbol Selection menu, as well as in tooltips. Finally, the description is the symbol's description. You can leave it blank if your symbol doesn't have any special effects.
 
+If you want your symbol to have any effects, you'll need to add a new function to your symbol file:
+```gdscript
+func add_conditional_effects(symbol, adjacent):
+    # ...
+```
+
+The arguments to this function are the symbol that the effects are being added to, and the symbols adjacent to that symbol. In order to add an effect to the symbol itself, use `symbol.add_effect(<effect>)`. If you want to add an effect to another symbol, eg. an adjacent symbol, use `symbol.add_effect_for_symbol(<other symbol>, <effect>)`. It is highly recommended for you to use LuckyAPI's effect builder API, but doing so is not required. Explaining how that works is beyond the scope of this tutorial.
+
+It is also possible to modify the "corner text" of your modded symbols. Think the text that shows how many symbols a geologist has consumed, or how many turns until a golem is destroyed. To modify this text, you'll need to add a new function to your symbol file:
+```gdscript
+func update_value_text(symbol, values):
+   # ...
+```
+
+Generally, there are 2 main things this number displays: The permanent bonus of a symbol (such as a geologist or diver), or the time until a symbol is automatically destroyed (such as a golem or coal). I've provided two basic templates for you to use to display these values, just copy and paste this into your code:
+
+```gdscript
+# Display the permanent bonus for a symbol. This one is pretty basic.
+func update_value_text(symbol, values):
+    symbol.value_text = symbol.permanent_bonus
+    symbol.value_text_color = "<color_FBF236>"
+
+# Display the amount of spins until a symbol is destroyed. Replace the `lifetime` with how many spins your symbol lasts for:
+func update_value_text(symbol, values):
+    symbol.value_text = lifetime - symbol.times_displayed
+    symbol.value_text_color = "<color_E14A68>"
+```
+
+This should be enough information for you to add any modded symbols you want to add. Now go ahead and make something cool!
