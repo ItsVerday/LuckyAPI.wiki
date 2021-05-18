@@ -12,7 +12,7 @@ func init(modloader: Reference, params):
 Make sure to replace the `<patching-symbol-id>` with the symbol's internal ID. If you aren't sure what the internal ID is, you may want to consult the [Luck be a Landlord Wiki](https://luck-be-a-landlord.fandom.com/wiki/Symbols) to find the ID.
 
 Remember to register your symbol patch in your `mod.gd`:
-```
+```gdscript
 ### mods/<mod-id>/mod.gd
 extends Reference
 
