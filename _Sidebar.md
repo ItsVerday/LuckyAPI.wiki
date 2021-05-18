@@ -1,4 +1,4 @@
-[Installation](https://github.com/ValgoBoi/LuckyAPI/wiki/Installation)
+[Installation](https://github.com/ValgoBoi/LuckyAPI/wiki/Installation) | [Mod Installation](https://github.com/ValgoBoi/LuckyAPI/wiki/Mod-Installation)
 
 Modding Tutorials: 
 - [Getting Started](https://github.com/ValgoBoi/LuckyAPI/wiki/Tutorial:-Getting-started-with-Modding)
