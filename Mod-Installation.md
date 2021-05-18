@@ -1,0 +1,8 @@
+# Installing LuckyAPI Mods
+This tutorial assumes that the mod you are installing is distributed as a `.zip` file. If you are a mod developer, distribute your mods as `.zip` files so that this tutorial can easily be followed. If the mod you are installing is a folder, you can zip it into a `.zip` using whatever software you like. If you aren't sure how to do so, give it a quick google.
+
+- First, download the mod from wherever it is uploaded. To find your mods folder, start the game and press `F8` to open up your run logs folder, which is named `run_logs`. Go into the parent folder of the `run_logs` folder, which should be named `Luck be a Landlord`. There should be a `mods` folder, which is the folder we are looking for. Go into this folder.
+- Next, move the mod `.zip` file into this folder. On Windows, you can do this by selecting the `.zip` file by clicking on it, right-clicking on the file to bring up its options, and selecting `Extract All...`.
+- There should be a new folder with the same name as your `.zip` file (minus the `.zip`). You should find another folder named after the mod's ID in the new folder. Move this folder into the `mods` folder. You should be able to open one folder from the `mods` folder and find the mod's `mod.json` file. If you can't find this file, keep moving the mod folder up until this file is one folder into the `mods` folder.
+
+When you start up your game, the mod should be loaded! If this is not the case, make sure you followed all these steps correctly. If you still can't get it to work, feel free to ask for help in [our Discord Server](https://discord.gg/7ZncdvbXp7)!
