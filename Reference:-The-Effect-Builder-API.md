@@ -54,3 +54,18 @@ If the symbol's y position in the symbol grid is equal to `compare`, then the co
 
 ## .if_has(property, value)
 If the symbol's array with name `property` contains the value `value`, then the condition will succeed.
+
+## .if_not_has(property, value)
+If the symbol's array with name `property` doesn't contain the value `value`, then the condition will succeed.
+
+## .if_property_random(property)
+Has a percent chance of succeeding equal to the symbol's property with name `property`.
+
+## if_property_less_than(property, compare)
+If the symbol's property with name `property` is less than the value of `compare`, then the condition will succeed.
+
+## if_property_at_least(property, compare)
+If the symbol's property with name `property` is at least the value of `compare`, then the condition will succeed.
+
+## if_property_equals(property, compare)
+If the symbol's property with name `property` equals the value of `compare`, then the condition will succeed.
