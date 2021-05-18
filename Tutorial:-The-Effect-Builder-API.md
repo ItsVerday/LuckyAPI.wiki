@@ -1,0 +1,56 @@
+Luck be a Landlord has an internal effect system which handles things such as symbols adding/boosting/destroying other symbols, or modifying themselves. Admittedly, it took a while for me to wrap my head around this system when working on the modloader. I created the Effect Builder API so that modders don't have to go through the same level of confusion. Essentially, the API allows you to build effects that symbols perform really easily, without needing to know how the game works internally. To get started, you can call the `effect()` function, which is available in all `ModSymbol` and `SymbolPatcher` instances. When passing the result from `effect()` into functions such as `symbol.add_effect()`, the symbol will treat it as any other effect.
+
+The `effect()` type has methods to specify conditions and effects. These methods can be chained.
+
+# Conditions
+Conditions are exactly that - conditions for the effect to activate. All conditions must succeed for the effect to successfully activate. If there are no conditions on the effect, then it will always activate.
+## .if_value_random(value_index)
+Pulls a value from the symbol's value array, and uses that as a chance to succeed. For example, if the symbol has a value array of `[10, 50, 2]`, and we call `.if_value_random(1)` on the effect, the effect will have a 50% chance to succeed (on top of all other conditions).
+
+## .if_value_at_least(value_index, compare)
+Pulls a value from the symbol's value array, and checks if that value is at least the value of `compare`. If it is, the condition will succeed.
+
+## .if_value_equals(value_index, compare)
+Pulls a value from the symbol's value array, and checks if that value is equal to the value of `compare`. If it is, the condition will succeed.
+
+## .if_final_value_less_than(compare)
+If the symbol's final value is less than `compare`, then the condition will succeed.
+
+## .if_final_value_equals(compare)
+If the symbol's final value is equal to `compare`, then the condition will succeed.
+
+## .if_value_bonus_less_than(compare, currency = "coin")
+If the symbol's bonus value for the given currency is less than `compare`, then the condition will succeed.
+
+## .if_value_bonus_at_least(compare, currency = "coin")
+If the symbol's bonus value for the given currency is at least the value of `compare`, then the condition will succeed.
+
+## .if_value_bonus_equals(compare, currency = "coin")
+If the symbol's bonus value for the given currency is exactly the value of `compare`, then the condition will succeed.
+
+## .if_value_multiplier_less_than(compare, currency = "coin")
+If the symbol's value multiplier for the given currency is less than `compare`, then the condition will succeed.
+
+## .if_value_multiplier_at_least(compare, currency = "coin")
+If the symbol's value multiplier for the given currency is at least the value of `compare`, then the condition will succeed.
+
+## .if_value_multiplier_equals(compare, currency = "coin")
+If the symbol's value multiplier for the given currency is exactly the value of `compare`, then the condition will succeed.
+
+## .if_type(symbol_type, not_previous = false)
+If the symbol is of the type specified, then the condition will succeed. If `not_previous` is true, then the previous types of the symbol during the current spin will be ignored.
+
+## .if_group(symbol_group, not_previous = false)
+If the symbol is in the group specified, then the condition will succeed. If `not_previous` is true, then the previous groups of the symbol during the current spin will be ignored.
+
+## .if_destroyed(compare = true, not_previous = false)
+If the symbol's destroyed condition is equal to `compare`, then the condition will succeed. If `not_previous` is true, then the previous states of the symbol during the current spin will be ignored.
+
+## .if_grid_x(compare)
+If the symbol's x position in the symbol grid is equal to `compare`, then the condition will succeed.
+
+## .if_grid_y(compare)
+If the symbol's y position in the symbol grid is equal to `compare`, then the condition will succeed.
+
+## .if_has(property, value)
+If the symbol's array with name `property` contains the value `value`, then the condition will succeed.
