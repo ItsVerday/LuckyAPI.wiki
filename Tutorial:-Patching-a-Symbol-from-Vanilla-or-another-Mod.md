@@ -128,3 +128,5 @@ Then, in your `mod.gd`, you can do:
 ```gdscript
 modloader.add_symbol_patch("res://mod-id/path/to/your/patch.gd", {"id": "a_symbol_id", "texture_path": "res://mod-id/path/to/your/texture.png"})
 ```
+
+That should be everything you need to know to patch vanilla symbols to your heart's content! Remember, if you ever need help with making mods, feel free to join [our Discord Server](https://discord.gg/7ZncdvbXp7) and ask for help!
