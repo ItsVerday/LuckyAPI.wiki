@@ -69,3 +69,57 @@ If the symbol's property with name `property` is at least the value of `compare`
 
 ## if_property_equals(property, compare)
 If the symbol's property with name `property` equals the value of `compare`, then the condition will succeed.
+
+# Effects
+If an effect's conditions all succeed, then the effect will do something. These methods cause the effect to perform certain actions.
+
+## .add_symbol_type(symbol_type)
+Adds a symbol to the player's inventory with ID `symbol_type`.
+
+## .add_symbol_group(symbol_group, min_rarity = "common")
+Adds a symbol to the player's inventory which is in the group `symbol_group`. The minimum rarity specifies the minimum rarity of the added symbol.
+
+## .add_item_type(item_type)
+Adds an item to the player's inventory with ID `item_type`.
+
+## .add_item_rarity(rarity)
+Adds an item to the player's inventory of a given rarity.
+
+## .change_value_bonus(bonus, currency = "coin", overwrite = false)
+Adds a number to the symbol's value bonus. The bonus is in the given currency, and `overwrite` determines whether the bonus will be overwritten entirely.
+
+## .change_value_multiplier(multiplier, currency = "coin", overwrite = false)
+Multiplies the symbol's value by `multiplier`. The multiplier is in the given currency, and `overwrite` determines whether the bonus will be overwritten entirely.
+
+## .change_type(symbol_type)
+Changes this symbol's type to `symbol_type`.
+
+## .change_group(group, min_rarity = "common")
+Changes this symbol's type to a random symbol in the group `group`. The rarity is always as least as rare as `min_rarity`.
+
+## .set_destroyed(destroyed = true)
+Changes this symbol's destroyed status to `destroyed`.
+
+## .set_drained(drained = true)
+Changes this symbol's drained status to `drained`. The drained status is from the Hex of Draining.
+
+## .set_removed()
+Marks this symbol as removed.
+
+## .set_value(property, value)
+Sets this symbol's property named `property` to `value`.
+
+## .add_to_value(property, difference)
+Adds `difference` to this symbol's property named `property`.
+
+## .multiply_value(property, multiplier)
+Multiplies the symbol's property called `property` by `multiplier`.
+
+## .add_permanent_bonus(bonus)
+Adds `bonus` to this symbol's permanent bonus.
+
+## .animate(animation, sfx_type = "default", targets = [])
+Animates this symbol with the animation named `animation`. The targets of this animation are `targets`. Additionally, the SFX named `sfx_type` is played for this symbol.
+
+## .set_target(target)
+Sets the target for this effect.
