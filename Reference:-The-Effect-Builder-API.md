@@ -1,6 +1,6 @@
 Luck be a Landlord has an internal effect system which handles things such as symbols adding/boosting/destroying other symbols, or modifying themselves. Admittedly, it took a while for me to wrap my head around this system when working on the modloader. I created the Effect Builder API so that modders don't have to go through the same level of confusion. Essentially, the API allows you to build effects that symbols perform really easily, without needing to know how the game works internally. To get started, you can call the `effect()` function, which is available in all `ModSymbol` and `SymbolPatcher` instances. When passing the result from `effect()` into functions such as `symbol.add_effect()`, the symbol will treat it as any other effect. The `effect()` type has methods to specify conditions and effects. These methods can be chained.
 
-Remember, if you ever need help with making mods, feel free to join our Discord Server and ask for help!
+Remember, if you ever need help with making mods, feel free to join [our Discord Server](https://discord.gg/7ZncdvbXp7) and ask for help!
 
 # Conditions
 Conditions are exactly that - conditions for the effect to activate. All conditions must succeed for the effect to successfully activate. If there are no conditions on the effect, then it will always activate.
