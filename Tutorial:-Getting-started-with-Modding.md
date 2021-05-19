@@ -20,8 +20,8 @@ Once you create a folder, you'll need to create a file called `mod.json`. This e
 Replace `<your mod id>` with the mod ID, or the folder name. Give yourself credit for your mod by replacing `<your name here>` with your name or gamertag. Replace `<display name for your mod>` with the display name for your mod, and `<description for your mod>` with your mod's description.
 
 Next, you'll need to create a `mod.gd` file - the central script for your mod. This is where you will register all your mod symbols and other content. You can paste this code in:
-```
-extends Reference
+```gdscript
+extends "res://modloader/Mod.gd"
 
 func load(modloader: Reference, mod_info, tree: SceneTree):
     print(mod_info.name + " is loading!")
