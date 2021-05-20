@@ -130,5 +130,7 @@ func update_value_text(symbol, values):
     symbol.value_text_color = "<color_E14A68>"
 ```
 
+Finally, mod symbols have a property called `findable` that determines whether they can be offered as an option to add to your inventory after a spin. By default this is true, and setting this to `false` will make the symbol "unfindable". To do this, just put `self.findable = false` in your mod symbol `init`.
+
 Remember, if you ever need help with making mods, feel free to join [our Discord Server](https://discord.gg/7ZncdvbXp7) and ask for help!
 This should be enough information for you to add any modded symbols you want to add. Now go ahead and make something cool!
