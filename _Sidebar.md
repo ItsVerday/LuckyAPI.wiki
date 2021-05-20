@@ -7,3 +7,4 @@ Modding Tutorials:
 
 Modding References:
 - [The Effect Builder API](https://github.com/ValgoBoi/LuckyAPI/wiki/Reference:-The-Effect-Builder-API)
+- [Vanilla Symbols and Groups](https://github.com/ValgoBoi/LuckyAPI/wiki/Reference:-Vanilla-Symbols-Groups-Data)
