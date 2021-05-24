@@ -1,5 +1,7 @@
 Luck be a Landlord has an internal effect system which handles things such as symbols adding/boosting/destroying other symbols, or modifying themselves. Admittedly, it took a while for me to wrap my head around this system when working on the modloader. I created the Effect Builder API so that modders don't have to go through the same level of confusion. Essentially, the API allows you to build effects that symbols perform really easily, without needing to know how the game works internally. To get started, you can call the `effect()` function, which is available in all `ModSymbol` and `SymbolPatcher` instances. When passing the result from `effect()` into functions such as `symbol.add_effect()`, the symbol will treat it as any other effect. The `effect()` type has methods to specify conditions and effects. These methods can be chained.
 
+In this reference, persistent data refers to a symbol's data which is saved in the save file. Non-persistent data is lost when the game is closed. If you aren't sure which to use, persistent is probably better.
+
 Remember, if you ever need help with making mods, feel free to join [our Discord Server](https://discord.gg/7ZncdvbXp7) and ask for help!
 
 # Conditions
@@ -70,29 +72,32 @@ If the symbol's property with name `property` is at least the value of `compare`
 ## .if_property_equals(property, compare)
 If the symbol's property with name `property` equals the value of `compare`, then the condition will succeed.
 
-## if_persistent_data_random(key, default = 0)
+## .if_persistent_data_random(key, default = 0)
 Has a percent chance of succeeding equal to the symbol's persistent data entry with key `key`. If the symbol doesn't have a persistent data entry with that key, then it defaults to the value of `default`.
 
-## if_persistent_data_less_than(key, compare, default = 0)
+## .if_persistent_data_less_than(key, compare, default = 0)
 If the symbol's persistent data entry with key `key` is less than the value of `compare` then the condition will succeed. If the symbol doesn't have a persistent data entry with that key, then it defaults to the value of `default`.
 
-## if_persistent_data_at_least(key, compare, default = 0)
+## .if_persistent_data_at_least(key, compare, default = 0)
 If the symbol's persistent data entry with key `key` is at least the value of `compare` then the condition will succeed. If the symbol doesn't have a persistent data entry with that key, then it defaults to the value of `default`.
 
-## if_persistent_data_equals(key, compare, default = 0)
+## .if_persistent_data_equals(key, compare, default = 0)
 If the symbol's persistent data entry with key `key` equals the value of `compare` then the condition will succeed. If the symbol doesn't have a persistent data entry with that key, then it defaults to the value of `default`.
 
-## if_non_persistent_data_random(key, default = 0)
+## .if_non_persistent_data_random(key, default = 0)
 Has a percent chance of succeeding equal to the symbol's non-persistent data entry with key `key`. If the symbol doesn't have a non-persistent data entry with that key, then it defaults to the value of `default`.
 
-## if_non_persistent_data_less_than(key, compare, default = 0)
+## .if_non_persistent_data_less_than(key, compare, default = 0)
 If the symbol's non-persistent data entry with key `key` is less than the value of `compare` then the condition will succeed. If the symbol doesn't have a non-persistent data entry with that key, then it defaults to the value of `default`.
 
-## if_non_persistent_data_at_least(key, compare, default = 0)
+## .if_non_persistent_data_at_least(key, compare, default = 0)
 If the symbol's non-persistent data entry with key `key` is at least the value of `compare` then the condition will succeed. If the symbol doesn't have a non-persistent data entry with that key, then it defaults to the value of `default`.
 
-## if_non_persistent_data_equals(key, compare, default = 0)
+## .if_non_persistent_data_equals(key, compare, default = 0)
 If the symbol's non-persistent data entry with key `key` equals the value of `compare` then the condition will succeed. If the symbol doesn't have a non-persistent data entry with that key, then it defaults to the value of `default`.
+
+## .negate()
+Negates the condition directly before this. In other words, if that condition would succeed, then it actually fails, and vice-versa.
 
 # Effects
 If an effect's conditions all succeed, then the effect will do something. These methods cause the effect to perform certain actions.
@@ -147,3 +152,21 @@ Animates this symbol with the animation named `animation`. The targets of this a
 
 ## .set_target(target)
 Sets the target for this effect.
+
+## .set_persistent_data(key, value)
+Sets the persistent data entry of the target with key `key` to `value`.
+
+## .add_to_persistent_data(key, value)
+Adds `value` to the persistent data entry of the target with key `key`.
+
+## .multiply_persistent_data(key, value)
+Multiplies the persistent data entry of the target with key `key` by `value`.
+
+## .set_non_persistent_data(key, value)
+Sets the non-persistent data entry of the target with key `key` to `value`.
+
+## .add_to_non_persistent_data(key, value)
+Adds `value` to the non-persistent data entry of the target with key `key`.
+
+## .multiply_non_persistent_data(key, value)
+Multiplies the non-persistent data entry of the target with key `key` by `value`.
