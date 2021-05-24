@@ -61,14 +61,38 @@ If the symbol's array with name `property` doesn't contain the value `value`, th
 ## .if_property_random(property)
 Has a percent chance of succeeding equal to the symbol's property with name `property`.
 
-## if_property_less_than(property, compare)
+## .if_property_less_than(property, compare)
 If the symbol's property with name `property` is less than the value of `compare`, then the condition will succeed.
 
-## if_property_at_least(property, compare)
+## .if_property_at_least(property, compare)
 If the symbol's property with name `property` is at least the value of `compare`, then the condition will succeed.
 
-## if_property_equals(property, compare)
+## .if_property_equals(property, compare)
 If the symbol's property with name `property` equals the value of `compare`, then the condition will succeed.
+
+## if_persistent_data_random(key, default = 0)
+Has a percent chance of succeeding equal to the symbol's persistent data entry with key `key`. If the symbol doesn't have a persistent data entry with that key, then it defaults to the value of `default`.
+
+## if_persistent_data_less_than(key, compare, default = 0)
+If the symbol's persistent data entry with key `key` is less than the value of `compare` then the condition will succeed. If the symbol doesn't have a persistent data entry with that key, then it defaults to the value of `default`.
+
+## if_persistent_data_at_least(key, compare, default = 0)
+If the symbol's persistent data entry with key `key` is at least the value of `compare` then the condition will succeed. If the symbol doesn't have a persistent data entry with that key, then it defaults to the value of `default`.
+
+## if_persistent_data_equals(key, compare, default = 0)
+If the symbol's persistent data entry with key `key` equals the value of `compare` then the condition will succeed. If the symbol doesn't have a persistent data entry with that key, then it defaults to the value of `default`.
+
+## if_non_persistent_data_random(key, default = 0)
+Has a percent chance of succeeding equal to the symbol's non-persistent data entry with key `key`. If the symbol doesn't have a non-persistent data entry with that key, then it defaults to the value of `default`.
+
+## if_non_persistent_data_less_than(key, compare, default = 0)
+If the symbol's non-persistent data entry with key `key` is less than the value of `compare` then the condition will succeed. If the symbol doesn't have a non-persistent data entry with that key, then it defaults to the value of `default`.
+
+## if_non_persistent_data_at_least(key, compare, default = 0)
+If the symbol's non-persistent data entry with key `key` is at least the value of `compare` then the condition will succeed. If the symbol doesn't have a non-persistent data entry with that key, then it defaults to the value of `default`.
+
+## if_non_persistent_data_equals(key, compare, default = 0)
+If the symbol's non-persistent data entry with key `key` equals the value of `compare` then the condition will succeed. If the symbol doesn't have a non-persistent data entry with that key, then it defaults to the value of `default`.
 
 # Effects
 If an effect's conditions all succeed, then the effect will do something. These methods cause the effect to perform certain actions.
