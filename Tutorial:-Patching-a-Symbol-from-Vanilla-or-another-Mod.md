@@ -43,25 +43,45 @@ func patch_value(value):
 ## Patching symbol Values
 This isn't too useful unless you are adding new behavior for your symbol. You can paste this code into your patch:
 ```gdscript
-func patch_values(values):
+func patch_values(values, value_index):
     values.push_back(5)
     return values
 ```
 
-Make sure to push any values you want into the values array.
+Make sure to push any values you want into the values array. The `value_index` parameter is the current length of the values array. In order for your patches to be more robust, you should use `value_index` as a starting index when accessing symbol values in your patch. Example:
+```gdscript
+var value_index: int
+
+# ...
+
+func patch_values(values, value_index):
+    self.value_index = value_index
+    # This is the value we want to reference in our description and conditional effects.
+    values.push_back(10)
+    return values
+
+func patch_description(description):
+    # The value_index will contain the index of our first patched value, so you don't have to guess what that index is.
+    # We add 1 to this value because the `values` tag in descriptions is indexed starting at 1. `values[0] == <value_1>`
+    return join(description, "This symbol has the number <value_" + str(value_index + 1) + "> in its value array.")
+
+func add_conditional_effects(symbol, adjacent):
+    # This effect is randomly activated with a 10% chance, the 10 is drawn from the values array.
+    symbol.add_effect(effect().if_value_random(value_index).animate("bounce"))
+```
 
 ## Patching symbol Rarity
 You can easily patch a symbol's rarity like so:
 ```gdscript
 func patch_rarity(rarity):
-    # Valid rarities are "common", "uncommon", "rare", and "very_rare"
+    # Valid rarities are "common", "uncommon", "rare", "very_rare", and null
     return "common"
 ```
 
 ## Patching symbol Groups
 Adding symbols to new groups is probably one of the most common uses for patching. This can be done like so:
 ```gdscript
-func patch_groups(values):
+func patch_groups(groups):
     groups.push_back("a_new_group")
     return groups
 ```
