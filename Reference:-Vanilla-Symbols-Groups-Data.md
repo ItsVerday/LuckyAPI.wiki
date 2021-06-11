@@ -1,5 +1,10 @@
 # Symbols
 
+### <a name="symbol_amethyst"></a>Amethyst `(amethyst)`
+Rare, Gives 1¢. From mod `vanilla`. In groups: `gem`.
+
+Whenever another symbol makes this symbol give additional ¢, this symbol permanently gives ¢1 more.
+
 ### <a name="symbol_anchor"></a>Anchor `(anchor)`
 Common, Gives 1¢. From mod `vanilla`. In groups: `poslikes and piratelikes`.
 
@@ -51,9 +56,9 @@ Common, Gives 1¢. From mod `vanilla`. In groups: `organism and animal`.
 Adjacent [Flower](#symbol_flower) give 2x more ¢.
 
 ### <a name="symbol_beehive"></a>Beehive `(beehive)`
-Rare, Gives 3¢. From mod `vanilla`. In groups: `spawner0 and spawner1`.
+Rare, Gives 3¢. From mod `vanilla`. In groups: `spawner0`.
 
-Has a 5% chance of adding [Bee](#symbol_bee). Has a 5% chance of adding [Honey](#symbol_honey).
+Has a 10% chance of adding [Honey](#symbol_honey).
 
 ### <a name="symbol_beer"></a>Beer `(beer)`
 Common, Gives 1¢. From mod `vanilla`. In groups: `food, booze, dwarflikes, and piratelikes`.
@@ -71,14 +76,14 @@ Uncommon, Gives 2¢. From mod `vanilla`. In groups: `spiritbox`.
 Adds 2 [Spirit](#symbol_spirit) when destroyed.
 
 ### <a name="symbol_billionaire"></a>Billionaire `(billionaire)`
-Uncommon, Gives 0¢. From mod `vanilla`. In groups: `organism, human, box, and robinhates`.
+Uncommon, Gives 0¢. From mod `vanilla`. In groups: `human, box, and robinhates`.
 
 Adjacent [Group `richlikes`](#group_richlikes) give 2x more ¢. Gives ¢35 when destroyed.
 
 ### <a name="symbol_bounty_hunter"></a>Bounty Hunter `(bounty_hunter)`
 Common, Gives 1¢. From mod `vanilla`. In groups: `organism and human`.
 
-Destroys adjacent [Thief](#symbol_thief). Gives ¢10 for each [Thief](#symbol_thief) destroyed.
+Destroys adjacent [Thief](#symbol_thief). Gives ¢20 for each [Thief](#symbol_thief) destroyed.
 
 ### <a name="symbol_bronze_arrow"></a>Bronze Arrow `(bronze_arrow)`
 Uncommon, Gives 0¢. From mod `vanilla`. In groups: `arrow and robinlikes`.
@@ -276,7 +281,7 @@ Common, Gives 1¢. From mod `vanilla`. In groups: `food, omelettestuff, chickens
 Has a 10% chance to transform into [Chick](#symbol_chick).
 
 ### <a name="symbol_eldritch_beast"></a>Eldritch Creature `(eldritch_beast)`
-Very Rare, Gives 4¢. From mod `vanilla`. In groups: `organism`.
+Very Rare, Gives 4¢. From mod `vanilla`. In groups: `organism and animal`.
 
 Destroys adjacent [Group `fossillikes`](#group_fossillikes). Gives ¢1 for each [Group `fossillikes`](#group_fossillikes) destroyed or removed this game.
 
@@ -301,7 +306,7 @@ Common, Gives 1¢. From mod `vanilla`. In groups: `plant and farmerlikes`.
 *No description...*
 
 ### <a name="symbol_frozen_fossil"></a>Frozen Fossil `(frozen_fossil)`
-Rare, Gives 0¢. From mod `vanilla`. In groups: `N/A`.
+Rare, Gives 0¢. From mod `vanilla`. In groups: `time_machine3`.
 
 Destroys itself after 20 spins. The amount of spins needed is reduced by 5 for each [Group `fossillikes`](#group_fossillikes) destroyed or removed this game. Adds [Eldritch Creature](#symbol_eldritch_beast) when destroyed.
 
@@ -326,7 +331,7 @@ Common, Gives 1¢. From mod `vanilla`. In groups: `organism, animal, and poslike
 *No description...*
 
 ### <a name="symbol_golem"></a>Golem `(golem)`
-Uncommon, Gives 0¢. From mod `vanilla`. In groups: `organism`.
+Uncommon, Gives 0¢. From mod `vanilla`. In groups: `organism and destroyable_matryoshka`.
 
 Destroys itself after 5 spins. Adds 5 [Ore](#symbol_ore) when destroyed.
 
@@ -426,9 +431,9 @@ Uncommon, Gives 0¢. From mod `vanilla`. In groups: `box and capsule`.
 Destroys itself. Gives ¢10 when destroyed.
 
 ### <a name="symbol_magic_key"></a>Magic Key `(magic_key)`
-Rare, Gives 1¢. From mod `vanilla`. In groups: `N/A`.
+Rare, Gives 2¢. From mod `vanilla`. In groups: `N/A`.
 
-Destroys adjacent [Group `chest`](#group_chest). Symbols destroyed this way give 2x more ¢. Destroys itself afterwards.
+Destroys adjacent [Group `chest`](#group_chest). Symbols destroyed this way give 3x more ¢. Destroys itself afterwards.
 
 ### <a name="symbol_magpie"></a>Magpie `(magpie)`
 Common, Gives -1¢. From mod `vanilla`. In groups: `organism, animal, bird, and slow`.
@@ -545,6 +550,11 @@ Uncommon, Gives 2¢. From mod `vanilla`. In groups: `plant, food, fruit, fruitli
 
 *No description...*
 
+### <a name="symbol_pear"></a>Pear `(pear)`
+Rare, Gives 1¢. From mod `vanilla`. In groups: `plant, food, fruit, and farmerlikes`.
+
+Whenever another symbol makes this symbol give additional ¢, this symbol permanently gives ¢1 more.
+
 ### <a name="symbol_pearl"></a>Pearl `(pearl)`
 Common, Gives 1¢. From mod `vanilla`. In groups: `gem, archlikes, and poslikes`.
 
@@ -565,10 +575,15 @@ Uncommon, Gives 2¢. From mod `vanilla`. In groups: `plant, food, fruit, fruitli
 
 *No description...*
 
-### <a name="symbol_rabbit"></a>Rabbit `(rabbit)`
-Common, Gives 1¢. From mod `vanilla`. In groups: `organism, animal, night, and spawner0`.
+### <a name="symbol_present"></a>Present `(present)`
+Common, Gives 0¢. From mod `vanilla`. In groups: `toddlerlikes, box, and time_machine3`.
 
-*No description...*
+Destroys itself after 12 spins. Gives ¢10 when destroyed.
+
+### <a name="symbol_rabbit"></a>Rabbit `(rabbit)`
+Uncommon, Gives 1¢. From mod `vanilla`. In groups: `organism, animal, night, and spawner0`.
+
+Permanently gives ¢2 more after giving ¢ 10 times.
 
 ### <a name="symbol_rabbit_fluff"></a>Rabbit Fluff `(rabbit_fluff)`
 Uncommon, Gives 2¢. From mod `vanilla`. In groups: `raritymod`.
@@ -705,6 +720,11 @@ Uncommon, Gives 0¢. From mod `vanilla`. In groups: `organism, animal, and box`.
 
 Adjacent [Empty](#symbol_empty) give ¢1 more. Destroys itself if adjacent to 0 [Empty](#symbol_empty). Gives ¢8 when destroyed.
 
+### <a name="symbol_void_fruit"></a>Void Fruit `(void_fruit)`
+Uncommon, Gives 0¢. From mod `vanilla`. In groups: `plant, food, fruit, box, and farmerlikes`.
+
+Adjacent [Empty](#symbol_empty) give ¢1 more. Destroys itself if adjacent to 0 [Empty](#symbol_empty). Gives ¢8 when destroyed.
+
 ### <a name="symbol_void_stone"></a>Void Stone `(void_stone)`
 Uncommon, Gives 0¢. From mod `vanilla`. In groups: `gem and box`.
 
@@ -737,23 +757,25 @@ Uncommon, Gives 2¢. From mod `vanilla`. In groups: `organism, animal, and night
 
 # Groups
 
+<a name="group_gem"></a>Group `gem`: [Amethyst](#symbol_amethyst), [Diamond](#symbol_diamond), [Emerald](#symbol_emerald), [Pearl](#symbol_pearl), [Ruby](#symbol_ruby), [Sapphire](#symbol_sapphire), [Shiny Pebble](#symbol_shiny_pebble), [Void Stone](#symbol_void_stone)
+
 <a name="group_poslikes"></a>Group `poslikes`: [Anchor](#symbol_anchor), [Crab](#symbol_crab), [Goldfish](#symbol_goldfish), [Oyster](#symbol_oyster), [Pearl](#symbol_pearl), [Snail](#symbol_snail), [Turtle](#symbol_turtle)
 
 <a name="group_piratelikes"></a>Group `piratelikes`: [Anchor](#symbol_anchor), [Beer](#symbol_beer), [Coin](#symbol_coin), [Lockbox](#symbol_lockbox), [Mega Chest](#symbol_mega_chest), [Orange](#symbol_orange), [Safe](#symbol_safe), [Treasure Chest](#symbol_treasure_chest)
 
-<a name="group_plant"></a>Group `plant`: [Apple](#symbol_apple), [Banana](#symbol_banana), [Cherry](#symbol_cherry), [Coconut](#symbol_coconut), [Flower](#symbol_flower), [Orange](#symbol_orange), [Peach](#symbol_peach), [Plum](#symbol_plum), [Strawberry](#symbol_strawberry), [Watermelon](#symbol_watermelon)
+<a name="group_plant"></a>Group `plant`: [Apple](#symbol_apple), [Banana](#symbol_banana), [Cherry](#symbol_cherry), [Coconut](#symbol_coconut), [Flower](#symbol_flower), [Orange](#symbol_orange), [Peach](#symbol_peach), [Pear](#symbol_pear), [Plum](#symbol_plum), [Strawberry](#symbol_strawberry), [Void Fruit](#symbol_void_fruit), [Watermelon](#symbol_watermelon)
 
-<a name="group_food"></a>Group `food`: [Apple](#symbol_apple), [Banana](#symbol_banana), [Beer](#symbol_beer), [Candy](#symbol_candy), [Cheese](#symbol_cheese), [Chemical Seven](#symbol_chemical_seven), [Cherry](#symbol_cherry), [Coconut Half](#symbol_coconut_half), [Egg](#symbol_egg), [Golden Egg](#symbol_golden_egg), [Honey](#symbol_honey), [Martini](#symbol_martini), [Milk](#symbol_milk), [Omelette](#symbol_omelette), [Orange](#symbol_orange), [Peach](#symbol_peach), [Plum](#symbol_plum), [Strawberry](#symbol_strawberry), [Watermelon](#symbol_watermelon), [Wine](#symbol_wine)
+<a name="group_food"></a>Group `food`: [Apple](#symbol_apple), [Banana](#symbol_banana), [Beer](#symbol_beer), [Candy](#symbol_candy), [Cheese](#symbol_cheese), [Chemical Seven](#symbol_chemical_seven), [Cherry](#symbol_cherry), [Coconut Half](#symbol_coconut_half), [Egg](#symbol_egg), [Golden Egg](#symbol_golden_egg), [Honey](#symbol_honey), [Martini](#symbol_martini), [Milk](#symbol_milk), [Omelette](#symbol_omelette), [Orange](#symbol_orange), [Peach](#symbol_peach), [Pear](#symbol_pear), [Plum](#symbol_plum), [Strawberry](#symbol_strawberry), [Void Fruit](#symbol_void_fruit), [Watermelon](#symbol_watermelon), [Wine](#symbol_wine)
 
-<a name="group_fruit"></a>Group `fruit`: [Apple](#symbol_apple), [Banana](#symbol_banana), [Cherry](#symbol_cherry), [Coconut](#symbol_coconut), [Coconut Half](#symbol_coconut_half), [Orange](#symbol_orange), [Peach](#symbol_peach), [Plum](#symbol_plum), [Strawberry](#symbol_strawberry), [Watermelon](#symbol_watermelon)
+<a name="group_fruit"></a>Group `fruit`: [Apple](#symbol_apple), [Banana](#symbol_banana), [Cherry](#symbol_cherry), [Coconut](#symbol_coconut), [Coconut Half](#symbol_coconut_half), [Orange](#symbol_orange), [Peach](#symbol_peach), [Pear](#symbol_pear), [Plum](#symbol_plum), [Strawberry](#symbol_strawberry), [Void Fruit](#symbol_void_fruit), [Watermelon](#symbol_watermelon)
 
 <a name="group_witchlikes"></a>Group `witchlikes`: [Apple](#symbol_apple), [Cat](#symbol_cat), [Crow](#symbol_crow), [Hex of Destruction](#symbol_hex_of_destruction), [Hex of Draining](#symbol_hex_of_draining), [Hex of Emptiness](#symbol_hex_of_emptiness), [Hex of Hoarding](#symbol_hex_of_hoarding), [Hex of Midas](#symbol_hex_of_midas), [Hex of Tedium](#symbol_hex_of_tedium), [Hex of Thievery](#symbol_hex_of_thievery), [Owl](#symbol_owl), [Spirit](#symbol_spirit)
 
-<a name="group_farmerlikes"></a>Group `farmerlikes`: [Apple](#symbol_apple), [Banana](#symbol_banana), [Cherry](#symbol_cherry), [Chick](#symbol_chick), [Chicken](#symbol_chicken), [Coconut](#symbol_coconut), [Cow](#symbol_cow), [Egg](#symbol_egg), [Flower](#symbol_flower), [Golden Egg](#symbol_golden_egg), [Milk](#symbol_milk), [Orange](#symbol_orange), [Peach](#symbol_peach), [Plum](#symbol_plum), [Seed](#symbol_seed), [Strawberry](#symbol_strawberry), [Watermelon](#symbol_watermelon)
+<a name="group_farmerlikes"></a>Group `farmerlikes`: [Apple](#symbol_apple), [Banana](#symbol_banana), [Cherry](#symbol_cherry), [Chick](#symbol_chick), [Chicken](#symbol_chicken), [Coconut](#symbol_coconut), [Cow](#symbol_cow), [Egg](#symbol_egg), [Flower](#symbol_flower), [Golden Egg](#symbol_golden_egg), [Milk](#symbol_milk), [Orange](#symbol_orange), [Peach](#symbol_peach), [Pear](#symbol_pear), [Plum](#symbol_plum), [Seed](#symbol_seed), [Strawberry](#symbol_strawberry), [Void Fruit](#symbol_void_fruit), [Watermelon](#symbol_watermelon)
 
 <a name="group_robinhates"></a>Group `robinhates`: [Apple](#symbol_apple), [Billionaire](#symbol_billionaire), [Target](#symbol_target)
 
-<a name="group_organism"></a>Group `organism`: [Geologist](#symbol_archaeologist), [Bartender](#symbol_bartender), [Bear](#symbol_bear), [Beastmaster](#symbol_beastmaster), [Bee](#symbol_bee), [Billionaire](#symbol_billionaire), [Bounty Hunter](#symbol_bounty_hunter), [Card Shark](#symbol_card_shark), [Cat](#symbol_cat), [Chef](#symbol_chef), [Chick](#symbol_chick), [Chicken](#symbol_chicken), [Cow](#symbol_cow), [Crab](#symbol_crab), [Crow](#symbol_crow), [Cultist](#symbol_cultist), [Dame](#symbol_dame), [Diver](#symbol_diver), [Dog](#symbol_dog), [Dwarf](#symbol_dwarf), [Eldritch Creature](#symbol_eldritch_beast), [Farmer](#symbol_farmer), [General Zaroff](#symbol_general_zaroff), [Goldfish](#symbol_goldfish), [Golem](#symbol_golem), [Goose](#symbol_goose), [Hooligan](#symbol_hooligan), [Joker](#symbol_joker), [King Midas](#symbol_king_midas), [Magpie](#symbol_magpie), [Miner](#symbol_miner), [Monkey](#symbol_monkey), [Mouse](#symbol_mouse), [Mrs. Fruit](#symbol_mrs_fruit), [Ninja](#symbol_ninja), [Owl](#symbol_owl), [Oyster](#symbol_oyster), [Pirate](#symbol_pirate), [Rabbit](#symbol_rabbit), [Robin Hood](#symbol_robin_hood), [Sloth](#symbol_sloth), [Snail](#symbol_snail), [Thief](#symbol_thief), [Toddler](#symbol_toddler), [Turtle](#symbol_turtle), [Void Creature](#symbol_void_creature), [Witch](#symbol_witch), [Wolf](#symbol_wolf)
+<a name="group_organism"></a>Group `organism`: [Geologist](#symbol_archaeologist), [Bartender](#symbol_bartender), [Bear](#symbol_bear), [Beastmaster](#symbol_beastmaster), [Bee](#symbol_bee), [Bounty Hunter](#symbol_bounty_hunter), [Card Shark](#symbol_card_shark), [Cat](#symbol_cat), [Chef](#symbol_chef), [Chick](#symbol_chick), [Chicken](#symbol_chicken), [Cow](#symbol_cow), [Crab](#symbol_crab), [Crow](#symbol_crow), [Cultist](#symbol_cultist), [Dame](#symbol_dame), [Diver](#symbol_diver), [Dog](#symbol_dog), [Dwarf](#symbol_dwarf), [Eldritch Creature](#symbol_eldritch_beast), [Farmer](#symbol_farmer), [General Zaroff](#symbol_general_zaroff), [Goldfish](#symbol_goldfish), [Golem](#symbol_golem), [Goose](#symbol_goose), [Hooligan](#symbol_hooligan), [Joker](#symbol_joker), [King Midas](#symbol_king_midas), [Magpie](#symbol_magpie), [Miner](#symbol_miner), [Monkey](#symbol_monkey), [Mouse](#symbol_mouse), [Mrs. Fruit](#symbol_mrs_fruit), [Ninja](#symbol_ninja), [Owl](#symbol_owl), [Oyster](#symbol_oyster), [Pirate](#symbol_pirate), [Rabbit](#symbol_rabbit), [Robin Hood](#symbol_robin_hood), [Sloth](#symbol_sloth), [Snail](#symbol_snail), [Thief](#symbol_thief), [Toddler](#symbol_toddler), [Turtle](#symbol_turtle), [Void Creature](#symbol_void_creature), [Witch](#symbol_witch), [Wolf](#symbol_wolf)
 
 <a name="group_human"></a>Group `human`: [Geologist](#symbol_archaeologist), [Bartender](#symbol_bartender), [Beastmaster](#symbol_beastmaster), [Billionaire](#symbol_billionaire), [Bounty Hunter](#symbol_bounty_hunter), [Card Shark](#symbol_card_shark), [Chef](#symbol_chef), [Cultist](#symbol_cultist), [Dame](#symbol_dame), [Diver](#symbol_diver), [Dwarf](#symbol_dwarf), [Farmer](#symbol_farmer), [General Zaroff](#symbol_general_zaroff), [Hooligan](#symbol_hooligan), [Joker](#symbol_joker), [King Midas](#symbol_king_midas), [Miner](#symbol_miner), [Mrs. Fruit](#symbol_mrs_fruit), [Ninja](#symbol_ninja), [Pirate](#symbol_pirate), [Robin Hood](#symbol_robin_hood), [Thief](#symbol_thief), [Toddler](#symbol_toddler), [Witch](#symbol_witch)
 
@@ -763,9 +785,7 @@ Uncommon, Gives 2¢. From mod `vanilla`. In groups: `organism, animal, and night
 
 <a name="group_spawner0"></a>Group `spawner0`: [Bartender](#symbol_bartender), [Beehive](#symbol_beehive), [Chicken](#symbol_chicken), [Cow](#symbol_cow), [Goose](#symbol_goose), [Hex of Midas](#symbol_hex_of_midas), [Oyster](#symbol_oyster), [Rabbit](#symbol_rabbit), [Tomb](#symbol_tomb)
 
-<a name="group_animal"></a>Group `animal`: [Bear](#symbol_bear), [Bee](#symbol_bee), [Cat](#symbol_cat), [Chick](#symbol_chick), [Chicken](#symbol_chicken), [Cow](#symbol_cow), [Crab](#symbol_crab), [Crow](#symbol_crow), [Dog](#symbol_dog), [Goldfish](#symbol_goldfish), [Goose](#symbol_goose), [Magpie](#symbol_magpie), [Monkey](#symbol_monkey), [Mouse](#symbol_mouse), [Owl](#symbol_owl), [Oyster](#symbol_oyster), [Rabbit](#symbol_rabbit), [Sloth](#symbol_sloth), [Snail](#symbol_snail), [Turtle](#symbol_turtle), [Void Creature](#symbol_void_creature), [Wolf](#symbol_wolf)
-
-<a name="group_spawner1"></a>Group `spawner1`: [Beehive](#symbol_beehive), [Chicken](#symbol_chicken)
+<a name="group_animal"></a>Group `animal`: [Bear](#symbol_bear), [Bee](#symbol_bee), [Cat](#symbol_cat), [Chick](#symbol_chick), [Chicken](#symbol_chicken), [Cow](#symbol_cow), [Crab](#symbol_crab), [Crow](#symbol_crow), [Dog](#symbol_dog), [Eldritch Creature](#symbol_eldritch_beast), [Goldfish](#symbol_goldfish), [Goose](#symbol_goose), [Magpie](#symbol_magpie), [Monkey](#symbol_monkey), [Mouse](#symbol_mouse), [Owl](#symbol_owl), [Oyster](#symbol_oyster), [Rabbit](#symbol_rabbit), [Sloth](#symbol_sloth), [Snail](#symbol_snail), [Turtle](#symbol_turtle), [Void Creature](#symbol_void_creature), [Wolf](#symbol_wolf)
 
 <a name="group_booze"></a>Group `booze`: [Beer](#symbol_beer), [Chemical Seven](#symbol_chemical_seven), [Martini](#symbol_martini), [Wine](#symbol_wine)
 
@@ -777,13 +797,13 @@ Uncommon, Gives 2¢. From mod `vanilla`. In groups: `organism, animal, and night
 
 <a name="group_spiritbox"></a>Group `spiritbox`: [Big Urn](#symbol_big_urn), [Tomb](#symbol_tomb), [Urn](#symbol_urn)
 
-<a name="group_box"></a>Group `box`: [Billionaire](#symbol_billionaire), [Chemical Seven](#symbol_chemical_seven), [Lockbox](#symbol_lockbox), [Wealthy Capsule](#symbol_lucky_capsule), [Mega Chest](#symbol_mega_chest), [Safe](#symbol_safe), [Target](#symbol_target), [Tedium Capsule](#symbol_tedium_capsule), [Thief](#symbol_thief), [Treasure Chest](#symbol_treasure_chest), [Void Creature](#symbol_void_creature), [Void Stone](#symbol_void_stone)
+<a name="group_box"></a>Group `box`: [Billionaire](#symbol_billionaire), [Chemical Seven](#symbol_chemical_seven), [Lockbox](#symbol_lockbox), [Wealthy Capsule](#symbol_lucky_capsule), [Mega Chest](#symbol_mega_chest), [Present](#symbol_present), [Safe](#symbol_safe), [Target](#symbol_target), [Tedium Capsule](#symbol_tedium_capsule), [Thief](#symbol_thief), [Treasure Chest](#symbol_treasure_chest), [Void Creature](#symbol_void_creature), [Void Fruit](#symbol_void_fruit), [Void Stone](#symbol_void_stone)
 
 <a name="group_arrow"></a>Group `arrow`: [Bronze Arrow](#symbol_bronze_arrow), [Golden Arrow](#symbol_golden_arrow), [Silver Arrow](#symbol_silver_arrow)
 
 <a name="group_robinlikes"></a>Group `robinlikes`: [Bronze Arrow](#symbol_bronze_arrow), [Golden Arrow](#symbol_golden_arrow), [Silver Arrow](#symbol_silver_arrow), [Thief](#symbol_thief)
 
-<a name="group_toddlerlikes"></a>Group `toddlerlikes`: [Bubble](#symbol_bubble), [Candy](#symbol_candy), [Piñata](#symbol_pinata)
+<a name="group_toddlerlikes"></a>Group `toddlerlikes`: [Bubble](#symbol_bubble), [Candy](#symbol_candy), [Piñata](#symbol_pinata), [Present](#symbol_present)
 
 <a name="group_capsule"></a>Group `capsule`: [Buffing Capsule](#symbol_buffing_powder), [Hustling Capsule](#symbol_hustler), [Item Capsule](#symbol_item_capsule), [Wealthy Capsule](#symbol_lucky_capsule), [Lucky Capsule](#symbol_rarity_capsule), [Removal Capsule](#symbol_removal_capsule), [Reroll Capsule](#symbol_reroll_capsule), [Tedium Capsule](#symbol_tedium_capsule)
 
@@ -799,11 +819,15 @@ Uncommon, Gives 2¢. From mod `vanilla`. In groups: `organism, animal, and night
 
 <a name="group_chickenstuff"></a>Group `chickenstuff`: [Chick](#symbol_chick), [Chicken](#symbol_chicken), [Egg](#symbol_egg), [Golden Egg](#symbol_golden_egg)
 
+<a name="group_spawner1"></a>Group `spawner1`: [Chicken](#symbol_chicken)
+
 <a name="group_suit"></a>Group `suit`: [Clubs](#symbol_clubs), [Diamonds](#symbol_diamonds), [Hearts](#symbol_hearts), [Spades](#symbol_spades)
 
 <a name="group_fossillikes"></a>Group `fossillikes`: [Cultist](#symbol_cultist), [Hex of Destruction](#symbol_hex_of_destruction), [Hex of Draining](#symbol_hex_of_draining), [Hex of Emptiness](#symbol_hex_of_emptiness), [Hex of Hoarding](#symbol_hex_of_hoarding), [Hex of Midas](#symbol_hex_of_midas), [Hex of Tedium](#symbol_hex_of_tedium), [Hex of Thievery](#symbol_hex_of_thievery), [Witch](#symbol_witch)
 
-<a name="group_gem"></a>Group `gem`: [Diamond](#symbol_diamond), [Emerald](#symbol_emerald), [Pearl](#symbol_pearl), [Ruby](#symbol_ruby), [Sapphire](#symbol_sapphire), [Shiny Pebble](#symbol_shiny_pebble), [Void Stone](#symbol_void_stone)
+<a name="group_time_machine3"></a>Group `time_machine3`: [Frozen Fossil](#symbol_frozen_fossil), [Present](#symbol_present)
+
+<a name="group_destroyable_matryoshka"></a>Group `destroyable_matryoshka`: [Golem](#symbol_golem), [Matryoshka Doll](#symbol_matryoshka_doll_1), [Matryoshka Doll](#symbol_matryoshka_doll_2), [Matryoshka Doll](#symbol_matryoshka_doll_3), [Matryoshka Doll](#symbol_matryoshka_doll_4)
 
 <a name="group_hex"></a>Group `hex`: [Hex of Destruction](#symbol_hex_of_destruction), [Hex of Draining](#symbol_hex_of_draining), [Hex of Emptiness](#symbol_hex_of_emptiness), [Hex of Hoarding](#symbol_hex_of_hoarding), [Hex of Midas](#symbol_hex_of_midas), [Hex of Tedium](#symbol_hex_of_tedium), [Hex of Thievery](#symbol_hex_of_thievery)
 
@@ -811,6 +835,5 @@ Uncommon, Gives 2¢. From mod `vanilla`. In groups: `organism, animal, and night
 
 <a name="group_slow"></a>Group `slow`: [Magpie](#symbol_magpie), [Owl](#symbol_owl), [Robin Hood](#symbol_robin_hood), [Sloth](#symbol_sloth), [Snail](#symbol_snail), [Turtle](#symbol_turtle)
 
-<a name="group_destroyable_matryoshka"></a>Group `destroyable_matryoshka`: [Matryoshka Doll](#symbol_matryoshka_doll_1), [Matryoshka Doll](#symbol_matryoshka_doll_2), [Matryoshka Doll](#symbol_matryoshka_doll_3), [Matryoshka Doll](#symbol_matryoshka_doll_4)
-
 <a name="group_night"></a>Group `night`: [Owl](#symbol_owl), [Rabbit](#symbol_rabbit), [Wolf](#symbol_wolf)
+
