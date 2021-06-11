@@ -147,7 +147,7 @@ func can_find_symbol(symbol_grid):
    return count_symbols("inventory", { "type": "highlander_clone" }) == 0
 ```
 
-You can put just about any condition you like in `can_find_symbol`, which can make for some interesting symbols.
+You can put just about any condition you like in `can_find_symbol`, which can make for some interesting gameplay.
 
 Remember, if you ever need help with making mods, feel free to join [our Discord Server](https://discord.gg/7ZncdvbXp7) and ask for help!
 This should be enough information for you to add any modded symbols you want to add. Now go ahead and make something cool!
