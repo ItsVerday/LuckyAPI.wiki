@@ -125,6 +125,16 @@ func update_value_text(symbol, values):
     symbol.value_text_color = "<color_FBF236>"
 ```
 
+## Controlling whether a symbol can be found
+For finer control over whether a symbol can be found, you must override the `can_find_symbol` function. This function should return true when a symbol should be findable, and false when it shouldn't be findable. For example, in order to make a symbol behave like the `highlander`, which can only be found if there are no highlanders in your inventory already, you can use this code:
+```gdscript
+func can_find_symbol(symbol_grid):
+   # This call to count_symbols counts the amount of symbols with id "highlander_clone". If there are 0 of these symbols, we return true, allowing for our highlander clone to be found. Otherwise, we return false, preventing it from being found.
+   return count_symbols("inventory", { "type": "highlander_clone" }) == 0
+```
+
+You can put just about any condition you like in `can_find_symbol`, which can make for some interesting gameplay.
+
 ## Using parameters to remove redundant patches
 Say you are a mod developer that is updating sprites to vanilla symbols. From the information we've seen so far, you can definitely do that, but it would require a lot of copy and pasting. Mod Symbols and Symbol Patches include a feature called parameters, which allows similar patches to be done with a single patch file.
 
