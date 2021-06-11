@@ -130,7 +130,24 @@ func update_value_text(symbol, values):
     symbol.value_text_color = "<color_E14A68>"
 ```
 
-Finally, mod symbols have a property called `findable` that determines whether they can be offered as an option to add to your inventory after a spin. By default this is true, and setting this to `false` will make the symbol "unfindable". To do this, just put `self.findable = false` in your mod symbol `init`.
+It is also possible to modify whether a symbol can be found, either from the symbol selection menu or by other means, using the `can_find_symbol` function. If you simply want to make a symbol "unfindable", you can just set the symbol's `findable` property to `false`:
+```
+func init(modloader: Reference, params):
+    self.modloader = modloader
+
+    # ...
+    self.findable = false
+    # ...
+```
+
+For finer control over whether a symbol can be found, you must override the `can_find_symbol` function. This function should return true when a symbol should be findable, and false when it shouldn't be findable. For example, in order to make a symbol behave like the `highlander`, which can only be found if there are no highlanders in your inventory already, you can use this code:
+```
+func can_find_symbol(symbol_grid):
+   # This call to count_symbols counts the amount of symbols with id "highlander_clone". If there are 0 of these symbols, we return true, allowing for our highlander clone to be found. Otherwise, we return false, preventing it from being found.
+   return count_symbols("inventory", { "type": "highlander_clone" }) == 0
+```
+
+You can put just about any condition you like in `can_find_symbol`, which can make for some interesting symbols.
 
 Remember, if you ever need help with making mods, feel free to join [our Discord Server](https://discord.gg/7ZncdvbXp7) and ask for help!
 This should be enough information for you to add any modded symbols you want to add. Now go ahead and make something cool!
