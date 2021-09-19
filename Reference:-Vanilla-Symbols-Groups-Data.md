@@ -811,7 +811,7 @@ Uncommon, Gives 2¢. From mod `vanilla`. In groups: `organism, animal, and night
 
 <a name="group_poslikes"></a>Group `poslikes`: [Anchor](#symbol_anchor), [Crab](#symbol_crab), [Goldfish](#symbol_goldfish), [Oyster](#symbol_oyster), [Pearl](#symbol_pearl), [Snail](#symbol_snail), [Turtle](#symbol_turtle)
 
-<a name="group_piratelikes"></a>Group `piratelikes`: [Anchor](#symbol_anchor), [Anchor](#symbol_anchor), [Beer](#symbol_beer), [Beer](#symbol_beer), [Coin](#symbol_coin), [Coin](#symbol_coin), [Lockbox](#symbol_lockbox), [Lockbox](#symbol_lockbox), [Mega Chest](#symbol_mega_chest), [Mega Chest](#symbol_mega_chest), [Orange](#symbol_orange), [Orange](#symbol_orange), [Safe](#symbol_safe), [Safe](#symbol_safe), [Treasure Chest](#symbol_treasure_chest), [Treasure Chest](#symbol_treasure_chest)
+<a name="group_piratelikes"></a>Group `piratelikes`: [Anchor](#symbol_anchor), [Beer](#symbol_beer), [Coin](#symbol_coin), [Lockbox](#symbol_lockbox), [Mega Chest](#symbol_mega_chest), [Orange](#symbol_orange), [Safe](#symbol_safe), [Treasure Chest](#symbol_treasure_chest)
 
 <a name="group_plant"></a>Group `plant`: [Apple](#symbol_apple), [Banana](#symbol_banana), [Cherry](#symbol_cherry), [Coconut](#symbol_coconut), [Flower](#symbol_flower), [Orange](#symbol_orange), [Peach](#symbol_peach), [Pear](#symbol_pear), [Strawberry](#symbol_strawberry), [Void Fruit](#symbol_void_fruit), [Watermelon](#symbol_watermelon)
 
